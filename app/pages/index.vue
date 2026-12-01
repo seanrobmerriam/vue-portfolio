@@ -1,16 +1,47 @@
+<script setup lang="ts">
+const services = ref([
+  {
+    title: 'Web Development',
+    description: 'Nuxt UI integrates with Nuxt Icon to access over 200,000+ icons from Iconify.',
+    icon: 'i-lucide-smile',
+    to: '/docs/getting-started/integrations/icons'
+  },
+  {
+    title: 'Design',
+    description: 'Nuxt UI integrates with Nuxt Fonts to provide plug-and-play font optimization.',
+    icon: 'i-lucide-a-large-small',
+    to: '/docs/getting-started/integrations/fonts'
+  },
+  {
+    title: 'Engineering',
+    description: 'Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.',
+    icon: 'i-lucide-sun-moon',
+    to: '/docs/getting-started/integrations/color-mode'
+  },
+    {
+    title: 'LLM Integrations',
+    description: 'Nuxt UI integrates with Nuxt Color Mode to switch between light and dark.',
+    icon: 'i-lucide-sun-moon',
+    to: '/docs/getting-started/integrations/color-mode'
+  },
+])
+</script>
+
 <template>
   <div>
+    <UPageSection>
     <UPageHero
-      title="Nuxt Starter Template"
-      description="A production-ready starter template powered by Nuxt UI. Build beautiful, accessible, and performant applications in minutes, not hours."
+      orientation="horizontal"
+      title="Hi, I'm Sean."
+      description="I build production-ready products for the modern web. Beautiful, accessible, and performant; choose 3."
       :links="[{
-        label: 'Get started',
-        to: 'https://ui.nuxt.com/docs/getting-started/installation/nuxt',
+        label: 'Contact',
+        to: '/contact',
         target: '_blank',
         trailingIcon: 'i-lucide-arrow-right',
         size: 'xl'
       }, {
-        label: 'Use this template',
+        label: 'View work',
         to: 'https://github.com/nuxt-ui-templates/starter',
         target: '_blank',
         icon: 'i-simple-icons-github',
@@ -19,8 +50,23 @@
         variant: 'subtle'
       }]"
     />
+         <UPageLogos
+     orientation="vertical"
+    :items="[
+      'i-simple-icons-github',
+      'i-simple-icons-discord',
+      'i-simple-icons-twitter',
+      'i-simple-icons-linkedin',
+    ]"
+  />
+
+    </UPageSection>
+
+
 
     <UPageSection
+      orientation="horizontal"
+      reverse="true"
       id="features"
       title="Everything you need to build modern Nuxt apps"
       description="Start with a solid foundation. This template includes all the essentials for building production-ready applications with Nuxt UI's powerful component system."
@@ -50,6 +96,15 @@
         description: 'Enterprise-ready architecture with proper error handling, SEO optimization, and security best practices built-in.'
       }]"
     />
+    <UPageSection>
+    <UPageGrid>
+    <UPageCard
+      v-for="(service, index) in services"
+      :key="index"
+      v-bind="service"
+    />
+  </UPageGrid>
+  </UPageSection>
 
     <UPageSection>
       <UPageCTA
