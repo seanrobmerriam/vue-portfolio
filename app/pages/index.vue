@@ -33,7 +33,7 @@ const services = ref([
     <UPageHero
       orientation="horizontal"
       title="Hi, I'm Sean."
-      description="I build production-ready products for the modern web. Beautiful, accessible, and performant; choose 3."
+      description="Based out of Santa Cruz, CA — I design and build production-ready products for the modern web."
       :links="[{
         label: 'Contact',
         to: '/contact',
@@ -49,8 +49,14 @@ const services = ref([
         color: 'neutral',
         variant: 'subtle'
       }]"
+    >
+
+        <img
+      src="/img/sean.png"
+      alt="Sean Merriam Illustration"
+      class="size-80 shadow-xl shadow-white rotate-4"
     />
-         <UPageLogos
+             <UPageLogos
      orientation="vertical"
     :items="[
       'i-simple-icons-github',
@@ -59,6 +65,8 @@ const services = ref([
       'i-simple-icons-linkedin',
     ]"
   />
+</UPageHero>
+
 
     </UPageSection>
 
