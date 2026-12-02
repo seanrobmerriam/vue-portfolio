@@ -18,15 +18,7 @@
 
 
   <UPageSection id="demos">
-    <DemoSites>
-      <NuxtImg
-        :src="item"
-        width="400"
-        height="250"
-        class="rounded-lg"
-        loading="eager"
-      />
-    </DemoSites>
+    <DemoSites />
   </UPageSection>
 
 </template>
