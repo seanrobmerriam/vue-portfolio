@@ -7,6 +7,16 @@
     <CTA />
   </UPageSection>
 
+  <UPageSection>
+     <Features />
+  </UPageSection>
+
+  <UPageSection>
+    <RecentPosts />
+  </UPageSection>
+
+
+
   <UPageSection id="demos">
     <DemoSites>
       <NuxtImg
@@ -19,5 +29,4 @@
     </DemoSites>
   </UPageSection>
 
-  <Features />
 </template>
